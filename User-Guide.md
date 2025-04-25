@@ -25,11 +25,11 @@ Key technologies used:
 
 1.  **Clone the Repository:**
     ```bash
-    git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY_NAME.git
+    git clone https://github.com/EwomazinoJohnny/ionic-game-library-pwa.git
     ```
 2.  **Navigate into Project Directory:**
     ```bash
-    cd YOUR_REPOSITORY_NAME
+    cd game-library
     ```
 3.  **Install Dependencies:**
     ```bash
@@ -54,6 +54,5 @@ Key technologies used:
     *   Navigate back to the Game List page using the back button in the header. The list should update to show the new genre you entered for that game.
     *   Click on the same game again to go back to its Detail page. The edited title and genre you saved previously should be displayed.
 
-## (Optional) Known Issues / Limitations
-*   The initial game list is based on a demo API (`my-json-server`) returning 'posts'. Titles are mapped to `Game X`, and initial genres default to `Unknown Genre`.
+## Known Issues / Limitations
 *   Haptic feedback only works on devices/platforms that support the Capacitor Haptics plugin (primarily native mobile). It may not occur when running via `ionic serve` in a desktop browser.
